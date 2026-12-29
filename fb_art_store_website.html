@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f3ed">
+<title>F.B Art Store | Art & Drawing Supplies</title>
+<style>
+:root{--ink:#202b2a;--muted:#66716d;--paper:#f6f3ed;--white:#fffefa;--green:#315b50;--orange:#d77b50;--line:#e7e1d7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.top{background:var(--green);color:#fff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.08em}
+header{max-width:1180px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.04em;font-size:21px}.mark{width:38px;height:38px;border-radius:12px;background:var(--orange);display:grid;place-items:center;color:white;font-family:Georgia,serif;font-size:20px}
+nav{display:flex;gap:28px;color:#53615c;font-size:14px}.cart{border:1px solid var(--line);border-radius:30px;padding:10px 15px;background:var(--white);font-size:13px}
+main{max-width:1180px;margin:auto;padding:10px 24px 70px}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:35px;align-items:center;padding:44px 0 56px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--orange);font-weight:800}
+h1{font-family:Georgia,serif;font-size:clamp(44px,6vw,76px);line-height:.99;letter-spacing:-.055em;font-weight:500;margin:17px 0 20px;max-width:600px}
+.lead{color:var(--muted);font-size:16px;line-height:1.75;max-width:470px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.primary,.secondary{border:0;border-radius:28px;padding:14px 21px;font-weight:700;font-size:13px}.primary{background:var(--green);color:white}.secondary{background:transparent;border:1px solid #cfc8bc}
+.hero-art{min-height:390px;border-radius:8px 90px 8px 8px;overflow:hidden;position:relative;background:linear-gradient(145deg,#e5c7a7,#d7a27f 48%,#b5c1a9);display:flex;align-items:center;justify-content:center}
+.paper{width:70%;height:78%;background:#fffaf0;transform:rotate(-5deg);box-shadow:0 22px 50px #57463830;display:grid;place-items:center;position:relative}
+.paper:before{content:"";position:absolute;inset:18px;border:1px solid #e8dfd0}
+.painting{font-size:clamp(90px,13vw,160px);filter:drop-shadow(5px 9px 4px #0002);transform:rotate(5deg)}
+.art-note{position:absolute;bottom:22px;right:25px;color:#fff;font-family:Georgia,serif;font-style:italic;font-size:20px}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:20px 0 22px}.section-head h2{font:500 35px Georgia,serif;margin:7px 0 0;letter-spacing:-.03em}.section-head p{color:var(--muted);font-size:13px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.product{background:var(--white);border:1px solid var(--line);padding:12px;border-radius:7px}
+.product-art{height:185px;border-radius:4px;display:grid;place-items:center;font-size:68px;position:relative;overflow:hidden}
+.product-art span{filter:drop-shadow(0 8px 6px #0002)}
+.p1{background:#ead9c4}.p2{background:#d6e0d2}.p3{background:#e8d6d0}.p4{background:#e3dfc9}
+.product h3{font-size:14px;margin:14px 2px 5px}.desc{font-size:12px;color:var(--muted);margin:0 2px 12px}.buyrow{display:flex;align-items:center;justify-content:space-between;margin:0 2px 2px}.price{font-weight:800;font-size:14px}.add{border:1px solid var(--line);background:white;border-radius:20px;padding:7px 11px;font-size:11px;font-weight:700;color:var(--green)}
+.about{margin-top:64px;background:#e9e6dc;padding:35px;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.about h2{font:500 34px Georgia,serif;margin:8px 0}.about p{color:var(--muted);line-height:1.7;font-size:14px}.promise{display:grid;grid-template-columns:1fr 1fr;gap:12px}.promise div{background:#f8f6f0;padding:18px;border-radius:5px;font-size:13px}.promise strong{display:block;margin-bottom:5px}
+footer{background:#243b35;color:#fff;padding:32px 24px}.foot{max-width:1132px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#c8d2cb}
+.cart-panel{position:fixed;right:18px;bottom:18px;background:var(--green);color:white;padding:13px 18px;border-radius:30px;box-shadow:0 8px 25px #0002;font-size:13px;display:none}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:24px}.hero-art{min-height:300px}.products{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.section-head p{display:none}}
+@media(max-width:440px){header{padding:17px}.cart{padding:9px 11px}main{padding-left:17px;padding-right:17px}.products{gap:10px}.product-art{height:140px}.product{padding:8px}.about{padding:23px}.foot{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="top">MAKE SOMETHING BEAUTIFUL — CREATE EVERY DAY</div>
+<header>
+  <a class="brand" href="#"><span class="mark">F.B</span><span>F.B Art Store</span></a>
+  <nav><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+  <button class="cart" onclick="showCart()">Bag (<span id="count">0</span>)</button>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Art supplies for curious minds</div>
+      <h1>Make room for a little creativity.</h1>
+      <p class="lead">Thoughtful drawing essentials, colourful tools and art materials to help every idea find its shape.</p>
+      <div class="actions"><a class="primary" href="#shop">Explore the collection</a><a class="secondary" href="#about">Discover our store</a></div>
+    </div>
+    <div class="hero-art" aria-label="Illustration of an art sheet and paint palette"><div class="paper"><div class="painting">🎨</div></div><div class="art-note">Ideas begin here.</div></div>
+  </section>
+  <section id="shop">
+    <div class="section-head"><div><div class="eyebrow">The collection</div><h2>Art room favourites</h2></div><p>Simple tools. Endless possibilities.</p></div>
+    <div class="products">
+      <article class="product"><div class="product-art p1"><span>✏️</span></div><h3>Sketching Pencil Set</h3><p class="desc">A versatile set for lines and shading.</p><div class="buyrow"><span class="price">₹199</span><button class="add" onclick="add('Sketching Pencil Set',199)">Add to bag</button></div></article>
+      <article class="product"><div class="product-art p2"><span>🖌️</span></div><h3>Artist Brush Set</h3><p class="desc">Brushes for detail and broad strokes.</p><div class="buyrow"><span class="price">₹249</span><button class="add" onclick="add('Artist Brush Set',249)">Add to bag</button></div></article>
+      <article class="product"><div class="product-art p3"><span>🖍️</span></div><h3>Colour Pencil Pack</h3><p class="desc">Bright colours for everyday drawing.</p><div class="buyrow"><span class="price">₹299</span><button class="add" onclick="add('Colour Pencil Pack',299)">Add to bag</button></div></article>
+      <article class="product"><div class="product-art p4"><span>📒</span></div><h3>Drawing Sketchbook</h3><p class="desc">A fresh page for your next idea.</p><div class="buyrow"><span class="price">₹179</span><button class="add" onclick="add('Drawing Sketchbook',179)">Add to bag</button></div></article>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div><div class="eyebrow">A space to create</div><h2>Every artist starts somewhere.</h2><p>F.B Art Store is a concept shop for people who love to draw, paint and explore. We believe good materials should make creativity feel welcoming and fun.</p></div>
+    <div class="promise"><div><strong>✦ Curated essentials</strong>Useful supplies for your art journey.</div><div><strong>✦ Made for learning</strong>For beginners and growing artists.</div><div><strong>✦ Creative freedom</strong>Try ideas and find your style.</div><div><strong>✦ Friendly service</strong>Questions are always welcome.</div></div>
+  </section>
+  <section id="contact" style="padding:48px 0 8px;text-align:center">
+    <div class="eyebrow">Let's connect</div><h2 style="font:500 32px Georgia,serif;margin:10px 0">Have a question about an item?</h2>
+    <p style="color:var(--muted);font-size:14px">Contact the store to ask about products, availability and orders.</p>
+    <a class="primary" href="mailto:your-email@example.com?subject=F.B%20Art%20Store%20enquiry">Email the store</a>
+    <p style="font-size:11px;color:var(--muted);margin-top:14px">Replace the sample email address with your real store email before publishing.</p>
+  </section>
+</main>
+<footer><div class="foot"><div class="brand"><span class="mark">F.B</span><span>F.B Art Store</span></div><small>© 2026 F.B Art Store · Create something wonderful.</small></div></footer>
+<div class="cart-panel" id="cartPanel" role="status"></div>
+<script>
+let items=[];
+function add(name,price){items.push({name,price});document.getElementById('count').textContent=items.length;const total=items.reduce((s,x)=>s+x.price,0);const p=document.getElementById('cartPanel');p.textContent=`${items.length} item(s) in bag · Total ₹${total}`;p.style.display='block';}
+function showCart(){const total=items.reduce((s,x)=>s+x.price,0);alert(items.length?`Your bag:\\n${items.map(x=>'• '+x.name+' — ₹'+x.price).join('\\n')}\\n\\nTotal: ₹${total}\\n\\nThis is a demo bag. Contact the store to place an order.`:'Your bag is empty. Explore the collection to add an item.');}
+</script>
+</body>
+</html>
